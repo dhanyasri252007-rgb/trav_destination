@@ -44,46 +44,25 @@ const closeModal =
 // ===============================
 
 async function loadDestinations() {
-
     try {
-
-        const response =
-            await fetch("destinations.json");
-
+        const response = await fetch("./destinations.json");
 
         if (!response.ok) {
-
             throw new Error(
-                "Unable to load JSON"
+                `Unable to load JSON: ${response.status}`
             );
-
         }
 
-
-        // JSON → JavaScript object
-
-        destinations =
-            await response.json();
-
-
-        // Create filter options
+        destinations = await response.json();
 
         createFilters();
-
-
-        // Display destinations
-
         displayDestinations(destinations);
 
-    }
-
-    catch (error) {
-
+    } catch (error) {
         console.error(error);
 
         grid.innerHTML =
             "<p>Unable to load destinations.</p>";
-
     }
 }
 
