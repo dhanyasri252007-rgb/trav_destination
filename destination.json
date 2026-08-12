@@ -1,0 +1,109 @@
+[
+    {
+        "id": 1,
+        "name": "Goa",
+        "location": "India",
+        "type": "Beach",
+        "budget": "Budget",
+        "cost": "₹8,000 - ₹15,000",
+        "bestTime": "November - February",
+        "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+        "description": "A beautiful coastal destination famous for beaches, nightlife and water sports.",
+        "highlights": [
+            "Baga Beach",
+            "Fort Aguada",
+            "Water Sports",
+            "Old Goa"
+        ]
+    },
+
+    {
+        "id": 2,
+        "name": "Manali",
+        "location": "India",
+        "type": "Mountain",
+        "budget": "Moderate",
+        "cost": "₹12,000 - ₹22,000",
+        "bestTime": "March - June",
+        "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1000&q=80",
+        "description": "A Himalayan destination famous for mountains, snow and adventure activities.",
+        "highlights": [
+            "Solang Valley",
+            "Rohtang Pass",
+            "Old Manali",
+            "River Rafting"
+        ]
+    },
+
+    {
+        "id": 3,
+        "name": "Jaipur",
+        "location": "India",
+        "type": "Heritage",
+        "budget": "Budget",
+        "cost": "₹7,000 - ₹14,000",
+        "bestTime": "October - March",
+        "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=1000&q=80",
+        "description": "The Pink City is famous for royal palaces, forts and rich Rajasthani culture.",
+        "highlights": [
+            "Amber Fort",
+            "Hawa Mahal",
+            "City Palace",
+            "Local Markets"
+        ]
+    },
+
+    {
+        "id": 4,
+        "name": "Bali",
+        "location": "Indonesia",
+        "type": "Beach",
+        "budget": "Moderate",
+        "cost": "₹30,000 - ₹55,000",
+        "bestTime": "April - October",
+        "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1000&q=80",
+        "description": "A tropical island famous for beaches, temples, rice terraces and culture.",
+        "highlights": [
+            "Ubud",
+            "Uluwatu Temple",
+            "Seminyak",
+            "Rice Terraces"
+        ]
+    },
+
+    {
+        "id": 5,
+        "name": "Dubai",
+        "location": "UAE",
+        "type": "Luxury",
+        "budget": "Luxury",
+        "cost": "₹60,000 - ₹1,20,000",
+        "bestTime": "November - March",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80",
+        "description": "A modern city known for luxury shopping, skyscrapers and desert adventures.",
+        "highlights": [
+            "Burj Khalifa",
+            "Dubai Mall",
+            "Desert Safari",
+            "Palm Jumeirah"
+        ]
+    },
+
+    {
+        "id": 6,
+        "name": "Paris",
+        "location": "France",
+        "type": "City",
+        "budget": "Luxury",
+        "cost": "₹90,000 - ₹1,50,000",
+        "bestTime": "April - June",
+        "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1000&q=80",
+        "description": "A world-famous city known for art, architecture, museums and fashion.",
+        "highlights": [
+            "Eiffel Tower",
+            "Louvre Museum",
+            "Notre-Dame",
+            "Montmartre"
+        ]
+    }
+]

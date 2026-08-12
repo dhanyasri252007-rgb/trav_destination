@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destination Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="hero">
+        <nav>
+            <h2>Travel Explorer</h2>
+            <span>Discover your next destination</span>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Explore the World</h1>
+            <p>
+                Find destinations based on your budget,
+                location and travel style.
+            </p>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Filters -->
+        <section class="filters">
+
+            <div>
+                <label>Search</label>
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search destinations..."
+                >
+            </div>
+
+            <div>
+                <label>Budget</label>
+                <select id="budget">
+                    <option value="all">All Budgets</option>
+                    <option value="Budget">Budget</option>
+                    <option value="Moderate">Moderate</option>
+                    <option value="Luxury">Luxury</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Location</label>
+                <select id="location">
+                    <option value="all">All Locations</option>
+                </select>
+            </div>
+
+            <div>
+                <label>Type</label>
+                <select id="type">
+                    <option value="all">All Types</option>
+                </select>
+            </div>
+
+            <button id="clearFilters">
+                Clear
+            </button>
+
+        </section>
+
+
+        <!-- Results -->
+        <div class="results-header">
+            <h2>Destinations</h2>
+            <span id="resultCount"></span>
+        </div>
+
+
+        <!-- DOM will generate cards here -->
+        <section id="destinationGrid" class="destination-grid"></section>
+
+
+        <div id="emptyState" class="empty hidden">
+            <h3>No destinations found</h3>
+            <p>Try changing your filters.</p>
+        </div>
+
+    </main>
+
+
+    <!-- Details Modal -->
+    <div id="modal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close">
+                &times;
+            </button>
+
+            <img id="modalImage" src="" alt="">
+
+            <div class="modal-body">
+
+                <span id="modalType" class="badge"></span>
+
+                <h2 id="modalTitle"></h2>
+
+                <p id="modalLocation"></p>
+
+                <p id="modalDescription"></p>
+
+                <div class="details">
+
+                    <div>
+                        <strong>Budget</strong>
+                        <span id="modalBudget"></span>
+                    </div>
+
+                    <div>
+                        <strong>Best Time</strong>
+                        <span id="modalBestTime"></span>
+                    </div>
+
+                    <div>
+                        <strong>Estimated Cost</strong>
+                        <span id="modalCost"></span>
+                    </div>
+
+                </div>
+
+
+                <h3>Highlights</h3>
+
+                <ul id="modalHighlights"></ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        Travel Destination Explorer
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
